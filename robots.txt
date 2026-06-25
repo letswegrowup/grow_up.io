@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://talhahori.github.io/grow_up/sitemap.xml

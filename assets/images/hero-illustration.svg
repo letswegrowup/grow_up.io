@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-labelledby="title desc">
+  <title id="title">Digital growth dashboard illustration</title>
+  <desc id="desc">Abstract software dashboard cards showing analytics, automation and delivery progress.</desc>
+  <rect width="720" height="520" rx="16" fill="#ffffff"/>
+  <rect x="56" y="54" width="608" height="390" rx="18" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="90" y="94" width="280" height="104" rx="12" fill="#0b2b4c"/>
+  <rect x="112" y="119" width="92" height="12" rx="6" fill="#93c5fd"/>
+  <rect x="112" y="148" width="210" height="14" rx="7" fill="#ffffff"/>
+  <rect x="112" y="174" width="150" height="10" rx="5" fill="#cbd5e1"/>
+  <rect x="398" y="94" width="232" height="104" rx="12" fill="#ecfdf5" stroke="#bbf7d0"/>
+  <path d="M430 158l42-42 38 28 55-61 35 33" fill="none" stroke="#059669" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="90" y="230" width="160" height="150" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="116" y="258" width="66" height="66" rx="10" fill="#dbeafe"/>
+  <rect x="116" y="342" width="96" height="10" rx="5" fill="#0b2b4c"/>
+  <rect x="116" y="360" width="76" height="8" rx="4" fill="#94a3b8"/>
+  <rect x="280" y="230" width="160" height="150" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="306" y="258" width="66" height="66" rx="10" fill="#d1fae5"/>
+  <rect x="306" y="342" width="96" height="10" rx="5" fill="#0b2b4c"/>
+  <rect x="306" y="360" width="76" height="8" rx="4" fill="#94a3b8"/>
+  <rect x="470" y="230" width="160" height="150" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="496" y="258" width="66" height="66" rx="10" fill="#ccfbf1"/>
+  <rect x="496" y="342" width="96" height="10" rx="5" fill="#0b2b4c"/>
+  <rect x="496" y="360" width="76" height="8" rx="4" fill="#94a3b8"/>
+  <circle cx="149" cy="291" r="18" fill="#0b2b4c"/>
+  <path d="M332 293l21 18 32-42" fill="none" stroke="#059669" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M513 297h32M529 281v32" stroke="#059669" stroke-width="8" stroke-linecap="round"/>
+</svg>
